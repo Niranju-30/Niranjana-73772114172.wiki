@@ -44,6 +44,8 @@
 ![Screenshot from 2023-12-04 20-50-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/bb17b864-7c32-4375-b341-855d7303b8be)
 ![Screenshot from 2023-12-04 20-47-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/9c53920f-0644-4a78-9bc8-4dbd0123e79f)
 
+
+
 # #Assignment-2
 ## 1.Ansible
 ### install ansible
@@ -55,6 +57,21 @@
 ### commit to github repo
 ![Screenshot from 2023-12-06 19-14-03](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/c75de437-6058-4054-b92a-d64a5ca3c82a)
 ![Screenshot from 2023-12-06 19-09-11](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/83780101-edec-4b54-89ec-2c14e8f779b8)
+
+## Docker
+### install docker
+![Screenshot from 2023-12-06 19-39-05](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/519d5708-d837-48b5-a71a-0f133c4280dd)
+### create account with personal emailid
+![Screenshot from 2023-12-06 19-45-51](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/5db69426-d14f-44d9-b32e-038836be71bc)
+![Screenshot from 2023-12-06 19-56-42](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/8f124d99-7078-4184-915e-4eabb1b819cd)
+### pull image alpine
+![Screenshot from 2023-12-06 22-31-36](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/e465f1e1-9a4b-426b-b36a-fb905e59b955)
+### alpine image with reg_no
+![Screenshot from 2023-12-06 22-50-46](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/ffab2475-0c7f-43e4-90c4-978925212450)
+### push the image to dockerhub
+![Screenshot from 2023-12-07 11-31-53](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/6f1011dd-bf57-41f5-8ed3-6fdcf78ded13)
+![Screenshot from 2023-12-07 11-33-05](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/44c8ebd4-7b06-4174-bff1-681e4e211608)
+
 
 
  
