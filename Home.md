@@ -75,7 +75,8 @@
 ## 3.Prometheus
 ### install prometheus
 ![Screenshot from 2023-12-08 17-08-45](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/4ba7ed99-0a5f-4708-8a7c-62a9c985ec48)
-![Screenshot from 2023-12-08 18-34-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/fc9e2e58-870d-4887-8408-f60054c7579
+![Screenshot from 2023-12-08 18-34-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/867a9058-a8c0-490a-9f1c-14a9077c4533)
+
 
 ## Grafana
 ### install grafana
