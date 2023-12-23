@@ -58,7 +58,7 @@
 ![Screenshot from 2023-12-06 19-14-03](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/c75de437-6058-4054-b92a-d64a5ca3c82a)
 ![Screenshot from 2023-12-06 19-09-11](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/83780101-edec-4b54-89ec-2c14e8f779b8)
 
-## Docker
+## 2.Docker
 ### install docker
 ![Screenshot from 2023-12-06 19-39-05](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/519d5708-d837-48b5-a71a-0f133c4280dd)
 ### create account with personal emailid
@@ -71,6 +71,26 @@
 ### push the image to dockerhub
 ![Screenshot from 2023-12-07 11-31-53](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/6f1011dd-bf57-41f5-8ed3-6fdcf78ded13)
 ![Screenshot from 2023-12-07 11-33-05](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/44c8ebd4-7b06-4174-bff1-681e4e211608)
+
+## 3.Prometheus
+### install prometheus
+![Screenshot from 2023-12-08 17-08-45](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/4ba7ed99-0a5f-4708-8a7c-62a9c985ec48)
+![Screenshot from 2023-12-08 18-34-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/fc9e2e58-870d-4887-8408-f60054c7579
+
+## Grafana
+### install grafana
+![Screenshot from 2023-12-08 16-40-30](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/677ba53f-8fbd-4f27-a527-efff7d3646d8)
+![Screenshot from 2023-12-08 16-41-32](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/1fa46884-03b0-4a83-b516-33e75bda6321)
+![Screenshot from 2023-12-08 16-43-50](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/6fbab9da-af82-48f5-b864-454fb2690708)
+### prometheus as data source
+![Screenshot from 2023-12-08 19-30-54](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/aacdb158-9df1-4972-b045-cfe47967ed02)
+![Screenshot from 2023-12-08 19-36-08](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/0c3bcfa4-a2f0-47e4-94c4-54ae1ff11b13)
+### grafana dashboard
+![Screenshot from 2023-12-08 19-59-03](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/492140e1-3cec-48d2-85f7-259073da4d37)
+![Screenshot from 2023-12-08 20-11-24](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/56435cc7-1e66-4b66-bc66-6d90dbd491bf)
+
+
+
 
 
 
