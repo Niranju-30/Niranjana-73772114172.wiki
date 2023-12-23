@@ -44,6 +44,19 @@
 ![Screenshot from 2023-12-04 20-50-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/bb17b864-7c32-4375-b341-855d7303b8be)
 ![Screenshot from 2023-12-04 20-47-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/9c53920f-0644-4a78-9bc8-4dbd0123e79f)
 
+# #Assignment-2
+## 1.Ansible
+### install ansible
+![Screenshot from 2023-12-06 15-13-31](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/0161edb4-7b22-4e4d-b704-7e73bc7270aa)
+### playbook with file named reg_no
+![Screenshot from 2023-12-06 19-19-20](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/828a765a-14fa-42c6-9394-3d5b29163053)
+### install package tree
+![Screenshot from 2023-12-06 18-36-39](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/0994a28e-caef-49a7-bce1-209003e1d0c4)
+### commit to github repo
+![Screenshot from 2023-12-06 19-14-03](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/c75de437-6058-4054-b92a-d64a5ca3c82a)
+![Screenshot from 2023-12-06 19-09-11](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/83780101-edec-4b54-89ec-2c14e8f779b8)
+
+
  
 
 
