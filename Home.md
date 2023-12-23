@@ -36,6 +36,14 @@
 ### deploy app in github pages
 ![Screenshot from 2023-12-05 13-53-21](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/70bd0180-27b9-4aba-ae62-a9b3630b4c87)
 ![Screenshot from 2023-12-23 15-28-49](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/91482640-b209-4c9a-8d3c-b5a9d71806a9)
+
+## 5.freestyle job in jenkins
+### clone the code
+![Screenshot from 2023-12-06 13-47-28](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/b4ad26d8-9fd8-4d61-a240-6d673f1a991d)
+### build and make job success
+![Screenshot from 2023-12-04 20-50-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/bb17b864-7c32-4375-b341-855d7303b8be)
+![Screenshot from 2023-12-04 20-47-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/9c53920f-0644-4a78-9bc8-4dbd0123e79f)
+
  
 
 
