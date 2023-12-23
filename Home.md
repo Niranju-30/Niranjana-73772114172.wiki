@@ -1,7 +1,33 @@
 #Welcome to the Niranjana-73772114172 wiki!
 
-# Assignment-1 #
+# # Assignment-1 #
 
-1.Virtualization
-## Download and install virtual box
+##  1.Virtualization
+### Download and install virtual box
+![WhatsApp Image 2023-12-23 at 1 47 22 PM](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/56e95513-2c37-4a91-b5ca-19dfa64ebb62)
+### ubuntu login screen
 ![Screenshot from 2023-12-05 12-37-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/7303f8a8-95ab-40a8-b252-7ea23dd7570f)
+
+## 2.Git + Github
+### Install Git
+![Screenshot from 2023-11-15 05-34-11](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/eba3b1cc-baba-4a0b-8e47-aae15b45aad8)
+### Github account with personal mailid
+![Screenshot from 2023-12-23 14-05-15](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/5d1e5a67-87e7-44b8-b79c-3296c7faf47f)
+### remote repo with reg_no
+![Screenshot from 2023-12-23 14-07-42](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/ac53fe68-4ec0-4b1e-ac87-3c12ee942a36)
+### create a file
+![Screenshot from 2023-12-23 14-17-12](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/7101b774-0a98-4555-aaf1-137ff05f9a49)
+### commit and push the file to remote repo
+![Screenshot from 2023-12-05 12-38-05](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/b901bc1d-909f-4798-942b-c3779154be3a)
+
+## Jenkins
+### install jenkins
+![Screenshot from 2023-12-23 14-30-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/10336247-b0be-4556-8638-7e3fcc981ff0)
+### configure jenkins with reg_no
+![Screenshot from 2023-12-04 20-50-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/e4a28805-e18d-4ce6-a0a9-7c42ef569bc7)
+### freestyle project
+![Screenshot from 2023-12-04 20-47-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/f68d8ce7-ffd8-4539-98cc-b24a3d3b314c)
+
+
+
+ 
