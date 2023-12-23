@@ -80,7 +80,7 @@
 
 ## Grafana
 ### install grafana
-![Screenshot from 2023-12-08 16-40-30](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/677ba53f-8fbd-4f27-a527-efff7d3646d8)
+![Screenshot from 2023-12-23 17-11-44](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/0b5956e7-c821-4f45-94b5-b85417babf3f)
 ![Screenshot from 2023-12-08 16-41-32](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/1fa46884-03b0-4a83-b516-33e75bda6321)
 ![Screenshot from 2023-12-08 16-43-50](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/6fbab9da-af82-48f5-b864-454fb2690708)
 ### prometheus as data source
