@@ -20,13 +20,24 @@
 ### commit and push the file to remote repo
 ![Screenshot from 2023-12-05 12-38-05](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/b901bc1d-909f-4798-942b-c3779154be3a)
 
-## Jenkins
+## 3.Jenkins
 ### install jenkins
 ![Screenshot from 2023-12-23 14-30-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/10336247-b0be-4556-8638-7e3fcc981ff0)
 ### configure jenkins with reg_no
 ![Screenshot from 2023-12-04 20-50-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/e4a28805-e18d-4ce6-a0a9-7c42ef569bc7)
 ### freestyle project
 ![Screenshot from 2023-12-04 20-47-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/f68d8ce7-ffd8-4539-98cc-b24a3d3b314c)
+
+## 4.React app
+### create basic react app
+![Screenshot from 2023-12-05 13-09-12](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/63c37b4c-ff96-4c35-9ca2-7661018a827b)
+### app to display details and test app locally
+![Screenshot from 2023-12-05 13-59-03](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/22ed39e5-0c0e-456a-b168-33d08114b09a)
+### deploy app in github pages
+![Screenshot from 2023-12-05 13-53-21](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/70bd0180-27b9-4aba-ae62-a9b3630b4c87)
+![Screenshot from 2023-12-23 15-28-49](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/91482640-b209-4c9a-8d3c-b5a9d71806a9)
+ 
+
 
 
 
