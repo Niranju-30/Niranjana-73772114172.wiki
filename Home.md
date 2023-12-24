@@ -44,6 +44,9 @@
 ![Screenshot from 2023-12-04 20-50-25](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/bb17b864-7c32-4375-b341-855d7303b8be)
 ![Screenshot from 2023-12-04 20-47-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/9c53920f-0644-4a78-9bc8-4dbd0123e79f)
 
+## video creation
+### Topic:Serverless Architecture
+17fqdPa1kc6ld3SWMofuBvVKFuQBH0L8Z
 
 
 # #Assignment-2
@@ -95,6 +98,12 @@
 ### grafana dashboard
 ![Screenshot from 2023-12-08 19-59-03](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/492140e1-3cec-48d2-85f7-259073da4d37)
 ![Screenshot from 2023-12-08 20-11-24](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/56435cc7-1e66-4b66-bc66-6d90dbd491bf)
+
+## 5.Poster
+![Niranjana Devops Poster](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/f7e10b17-15b2-4aae-8727-f3336eac22a9)
+
+## 8.DEV post
+https://dev.to/niranju30/docker-3il3
 
 
 
