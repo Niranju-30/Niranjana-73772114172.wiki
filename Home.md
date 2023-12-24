@@ -102,8 +102,14 @@ https://drive.google.com/file/d/17fqdPa1kc6ld3SWMofuBvVKFuQBH0L8Z/view
 ## 5.Poster
 ![Niranjana Devops Poster](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/f7e10b17-15b2-4aae-8727-f3336eac22a9)
 
+## 6.PPT
+https://docs.google.com/presentation/d/1cHU3AcbXiN2uKdsCEAeVTIwH96hpJWKr/edit?usp=drive_link&ouid=106152020589701642921&rtpof=true&sd=true
+
 ## 8.DEV post
 https://dev.to/niranju30/docker-3il3
+
+## DRIVE LINK
+https://drive.google.com/drive/u/0/folders/1LH7buSIxLF0IpkHe_H4rwPt9RM91FgOT
 
 
 
