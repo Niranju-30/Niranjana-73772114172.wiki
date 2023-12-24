@@ -76,7 +76,13 @@
 ### install prometheus
 ![Screenshot from 2023-12-08 17-08-45](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/4ba7ed99-0a5f-4708-8a7c-62a9c985ec48)
 ![Screenshot from 2023-12-08 18-34-06](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/867a9058-a8c0-490a-9f1c-14a9077c4533)
-
+### configure prometheus
+![Screenshot from 2023-12-24 14-44-33](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/a90dad3e-12ea-42b1-9e21-48c3b7157e29)
+![Screenshot from 2023-12-24 14-48-05](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/27c0c610-50be-45a5-b407-12681a36655d)
+### confirm prometheus is up
+![Screenshot from 2023-12-24 14-52-41](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/49994eb3-ddeb-4c39-9f3c-f776ad83fe5b)
+### targets page
+![Screenshot from 2023-12-24 14-45-10](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/1e6fba15-c10c-4bf2-9fa1-876a381a4680)
 
 ## Grafana
 ### install grafana
