@@ -1,4 +1,4 @@
-#Welcome to the Niranjana-73772114172 wiki!
+# # Welcome to the Niranjana-73772114172 wiki!
 
 # # Assignment-1 #
 
@@ -84,7 +84,7 @@
 ### targets page
 ![Screenshot from 2023-12-24 14-45-10](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/1e6fba15-c10c-4bf2-9fa1-876a381a4680)
 
-## Grafana
+## 4.Grafana
 ### install grafana
 ![Screenshot from 2023-12-23 17-11-44](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/0b5956e7-c821-4f45-94b5-b85417babf3f)
 ![Screenshot from 2023-12-08 16-41-32](https://github.com/Niranju-30/Niranjana-73772114172/assets/146158986/1fa46884-03b0-4a83-b516-33e75bda6321)
