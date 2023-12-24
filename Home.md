@@ -108,8 +108,6 @@ https://docs.google.com/presentation/d/1cHU3AcbXiN2uKdsCEAeVTIwH96hpJWKr/edit?us
 ## 8.DEV post
 https://dev.to/niranju30/docker-3il3
 
-## DRIVE LINK
-https://drive.google.com/drive/u/0/folders/1LH7buSIxLF0IpkHe_H4rwPt9RM91FgOT
 
 
 
