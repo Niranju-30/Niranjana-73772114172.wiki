@@ -105,6 +105,9 @@ https://drive.google.com/file/d/17fqdPa1kc6ld3SWMofuBvVKFuQBH0L8Z/view
 ## 6.PPT
 https://docs.google.com/presentation/d/1cHU3AcbXiN2uKdsCEAeVTIwH96hpJWKr/edit?usp=drive_link&ouid=106152020589701642921&rtpof=true&sd=true
 
+## 7.LINKEDIN url
+https://www.linkedin.com/posts/niranjana-m-84408524a_poster-on-devops-activity-7145450065359167489-4Hji?utm_source=share&utm_medium=member_android
+
 ## 8.DEV post
 https://dev.to/niranju30/docker-3il3
 
